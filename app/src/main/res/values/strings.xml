@@ -1,3 +1,94 @@
 <resources>
     <string name="app_name">Lab3Mobile</string>
+    <string name="day">Day</string>
+
+    <string name="item1_title">Start Small</string>
+    <string name="item1_description">Don\'t try to conquer Everest on your very first day. Your main goal is simply to start moving. Schedule a 15-minute walk at a calm pace for today. You can go out during your lunch break or walk home from the subway station. The key is to create a habit of daily activity, even in the most gentle way.</string>
+
+    <string name="item2_title">Morning Workout</string>
+    <string name="item2_description">Just 5–10 minutes after waking up can wake up your body and kickstart your metabolism. No complex exercises are needed: bends, head turns, shoulder rolls, a few squats, and stretches. This will take less time than scrolling through social media feeds and will energize you for the whole day.</string>
+
+    <string name="item3_title">Water is Your Main Ally</string>
+    <string name="item3_description">During workouts, your body loses fluids, and even mild dehydration reduces endurance and concentration. Make it a rule to drink a glass of water an hour before exercise and take a couple of sips every 15–20 minutes during activity. On regular days, carry a bottle with you so you don\'t forget to drink.</string>
+
+    <string name="item4_title">Find a Partner</string>
+    <string name="item4_description">Working out with a friend or colleague is much more fun and creates accountability. When you know someone is waiting for you, it\'s harder to cancel. Plus, joint workouts mean healthy competition and mutual support: you can spot each other during exercises and simply have a good time.</string>
+
+    <string name="item5_title">Stretching After Sleep</string>
+    <string name="item5_description">In the morning, muscles and joints are still \"stiff,\" so light stretching will help you smoothly transition into your work rhythm. Try a simple exercise: while lying in bed, pull your knees to your chest, hug them with your arms, and rock back and forth. Then sit up and slowly tilt your head from side to side. This relieves nighttime tension and improves blood circulation.</string>
+
+    <string name="item6_title">Proper Footwear</string>
+    <string name="item6_description">Running in skateboarding sneakers or doing squats in ballet flats can lead to injuries. If you\'ve decided to get serious, invest in quality shoes that match your chosen sport. They provide cushioning, foot support, and ensure proper technique. Your feet will thank you.</string>
+
+    <string name="item7_title">Warm-up is a Must</string>
+    <string name="item7_description">Never neglect a warm–up, even if you\'re in a huge hurry. 5–10 minutes of light cardio (jogging in place, jumping jacks, swings) and joint exercises warm up your muscles and ligaments, increase blood flow, and prepare your heart for the load. This reduces the risk of sprains and makes the main workout more effective.</string>
+
+    <string name="item8_title">Bodyweight Strength</string>
+    <string name="item8_description">You don\'t need a gym for strong, toned muscles. Push-ups, squats, lunges, planks, and glute bridges are the basics you can do anywhere. Today, try doing 3 sets of as many reps as possible (e.g., push-ups from a table or the floor) and write down your result to compare in a week.</string>
+
+    <string name="item9_title">Set a Goal</string>
+    <string name="item9_description">A goal should be specific and measurable: not just \"I want to lose weight,\" but \"I want to do 15 push-ups in a row in a month\" or \"I want to run 5 km without stopping in 8 weeks.\" Write your goal down and put it somewhere visible. This will be your anchor, preventing you from giving up on lazy days.</string>
+
+    <string name="item10_title">Listen to Your Body</string>
+    <string name="item10_description">Sports should bring health, not pain. Sharp pain in joints or muscles (not to be confused with pleasant soreness) is a signal to stop. Don\'t try to push through it forcefully. It\'s better to reduce the load or replace the exercise than to get injured and be sidelined for a month. Respect your feelings.</string>
+
+    <string name="item11_title">Workout to Music</string>
+    <string name="item11_description">The right playlist works wonders: it distracts from fatigue, sets the pace, and boosts your mood. Create a selection of tracks with a clear beat (120–140 bpm for running, energetic tracks for strength training). When you feel like giving up on an exercise, your favorite song will give you an extra push.</string>
+
+    <string name="item12_title">Fresh Air</string>
+    <string name="item12_description">If possible, take your workout outside. Running in the park, cycling, Nordic walking, or even a series of exercises on the grass saturates your blood with oxygen and engages stabilizer muscles more than indoor workouts. Plus, sunlight helps produce vitamin D, essential for bones and immunity.</string>
+
+    <string name="item13_title">Meal Plan</string>
+    <string name="item13_description">Sport and nutrition are inseparable. Without the right fuel, you can\'t progress. Today, spend 10 minutes creating a rough daily menu: include complex carbs (porridge) before your workout for energy, and protein (chicken, fish, cottage cheese) afterward for muscle recovery. And don\'t forget veggies!</string>
+
+    <string name="item14_title">Activity Tracker</string>
+    <string name="item14_description">Install a pedometer app on your phone or wear a fitness tracker. Simply tracking your steps (aim for at least 7,000–8,000, ideally 10,000) motivates you to walk an extra distance instead of taking the bus. Seeing your progress in numbers is very inspiring.</string>
+
+    <string name="item15_title">Yoga or Pilates</string>
+    <string name="item15_description">Strength and cardio are important, but don\'t forget flexibility and balance. Yoga and Pilates strengthen deep core muscles, improve posture, and teach proper breathing. Just 15–20 minutes a day is enough: try simple evening asanas (downward dog, child\'s pose) or spine stretching exercises.\n\n</string>
+
+    <string name="item16_title">Don\'t Forget Your Back</string>
+    <string name="item16_description">A sedentary lifestyle puts stress on the spine. Add exercises to strengthen your back muscles to your daily routine: hyperextensions (lying on your stomach, lifting arms and legs), \"the boat,\" bent-over dumbbell rows. A strong muscle corset will protect you from future pain and injuries.</string>
+
+    <string name="item17_title">Interval Training</string>
+    <string name="item17_description">If you\'re short on time, intervals (HIIT) are your choice. Short bursts of intense effort alternate with rest: for example, 30 seconds of burpees, 15 seconds of rest, repeated for 8–10 rounds. This type of workout burns calories for hours after you finish and takes only 15–20 minutes.</string>
+
+    <string name="item18_title">Sports and Sleep Schedule</string>
+    <string name="item18_description">Muscles grow and recover not during the workout, but during sleep. Lack of sleep reduces growth hormone production and increases cortisol, hindering progress. Try to go to bed by 11 PM and sleep for 7–8 hours. This will make every workout more effective.</string>
+
+    <string name="item19_title">Cool-down and Stretching</string>
+    <string name="item19_description">After intense exercise, be sure to spend 5–10 minutes on a cool-down: light jogging transitioning into walking, and stretching the main muscles worked. This speeds up the removal of lactic acid, reduces soreness, and calms the nervous system, helping you smoothly transition back to regular activities.</string>
+
+    <string name="item20_title">Incorporate Sport into Your Routine</string>
+    <string name="item20_description">You don\'t always need to set aside a dedicated hour. Use everyday moments: take the stairs, park farther from the entrance, do squats while the kettle boils, or hold a plank during commercial breaks. These \"micro-workouts\" subtly accumulate activity.</string>
+
+    <string name="item21_title">Sports Challenge</string>
+    <string name="item21_description">Throw down a challenge for yourself: \"30 days of squats,\" \"100 push-ups a day,\" or simply increase your step count by 2,000 each week. Challenges turn sports into a game and help you stay consistent. Share your challenge on social media—support from friends provides extra motivation.</string>
+
+    <string name="item22_title">Fitness Bracelet</string>
+    <string name="item22_description">If you don\'t have one yet, consider getting one. Bracelets not only count steps but also remind you to move, monitor your heart rate and sleep quality. Seeing objective data makes it easier to adjust your load and avoid overtraining.</string>
+
+    <string name="item23_title">Try Something New</string>
+    <string name="item23_description">If your usual workouts have become boring, switch up the activity. Sign up for a trial class in dancing, rock climbing, swimming, or martial arts. New movements engage different muscles, and the interest in the process will bring back your motivation.</string>
+
+    <string name="item24_title">Technique Over Weight</string>
+    <string name="item24_description">Chasing heavy weights in the gym often leads to injuries. Master proper technique with light weights or none at all. It\'s better to do 15 perfect squats than 10 with a curved spine. If possible, record yourself on video to analyze your movements.</string>
+
+    <string name="item25_title">Workout Log</string>
+    <string name="item25_description">Get a notebook or a note on your phone to record: date, exercises, number of sets and reps, how you felt. Progress isn\'t always visible, but numbers will clearly show you\'re getting stronger. This is great motivation to keep going.</string>
+
+    <string name="item26_title">Home Equipment</string>
+    <string name="item26_description">To diversify home workouts, you don\'t need expensive machines. A mat, a pair of dumbbells (or water bottles), and a resistance band are enough. Today, try adding exercises with resistance: bicep curls with dumbbells, lateral raises, band rows.</string>
+
+    <string name="item27_title">Protein After Workout</string>
+    <string name="item27_description">Within 30–60 minutes after exercise, the \"anabolic window\" opens when nutrients are absorbed best. Eat a portion of protein (chicken breast, fish, tofu, protein shake) along with carbs (buckwheat, rice, banana). This speeds up muscle recovery and maximizes the benefit of your workout.</string>
+
+    <string name="item28_title">Discipline vs. Motivation</string>
+    <string name="item28_description">Motivation is fickle: here today, gone tomorrow. Discipline, however, always works. Make an agreement with yourself to stick to your schedule regardless of your mood (except when you\'re sick, of course). After 3–4 weeks, it will become a habit, and sports will be a natural part of your life.</string>
+
+    <string name="item29_title">Active Weekend</string>
+    <string name="item29_description">On Saturday or Sunday, get out into nature: a walk in the forest, a bike ride, rollerblading, or just playing football with the kids. Active rest in the fresh air recharges you for the workweek and helps you recover from hard workouts.</string>
+
+    <string name="item30_title">Celebrate Your Success</string>
+    <string name="item30_description">You\'ve completed a 30-day challenge—that\'s a great reason to treat yourself. Buy new workout gear, get a massage, or just watch a good movie with a sense of accomplishment. The main thing to remember is that sport isn\'t a temporary campaign; it\'s a lifestyle. Keep moving forward!</string>
 </resources>
