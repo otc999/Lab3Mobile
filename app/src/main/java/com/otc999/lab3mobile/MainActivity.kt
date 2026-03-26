@@ -1,47 +1,44 @@
 package com.otc999.lab3mobile
 
+import android.content.Intent
 import android.os.Bundle
-import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.otc999.lab3mobile.ui.theme.Lab3MobileTheme
+import androidx.appcompat.app.AppCompatActivity
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 
-class MainActivity : ComponentActivity() {
+class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContent {
-            Lab3MobileTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+        setContentView(R.layout.activity_main)
+
+        var tipList = mutableListOf<Tip>()
+        for (i in 1..30) {
+            val title = "item${i}_title"
+            val description = "item${i}_description"
+            val titleResId = resources.getIdentifier(title, "string", packageName)
+            val descriptionResId = resources.getIdentifier(description, "string", packageName)
+
+            val imageName = "pic$i"
+            var imageResId = resources.getIdentifier(imageName, "drawable", packageName)
+            if (imageResId == 0) {
+                imageResId = R.drawable.ic_launcher_foreground
             }
+
+            tipList.add(Tip(i, getString(titleResId), imageResId, getString(descriptionResId)))
         }
-    }
-}
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
+        val adapter = TipAdapter(tipList) { tip ->
+            val intent = Intent(this, DetailActivity::class.java).apply {
+                putExtra("dayNumber", tip.dayNumber)
+                putExtra("title", tip.title)
+                putExtra("imageRes", tip.image)
+                putExtra("description", tip.description)
+            }
+            startActivity(intent)
+        }
 
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    Lab3MobileTheme {
-        Greeting("Android")
+        val recyclerView: RecyclerView = findViewById(R.id.rvTips)
+        recyclerView.layoutManager = LinearLayoutManager(this)
+        recyclerView.adapter = adapter
     }
 }
